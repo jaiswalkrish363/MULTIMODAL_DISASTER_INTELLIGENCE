@@ -1,3 +1,4 @@
+
 Flask
 Werkzeug
 numpy
@@ -6,5 +7,7 @@ scikit-learn
 Pillow
 matplotlib
 folium
-gunicorn
 tensorflow
+joblib
+requests
+reportlab
